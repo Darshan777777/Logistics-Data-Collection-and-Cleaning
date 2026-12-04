@@ -1,0 +1,6 @@
+Scenario,Average_Requested,Average_Delivered,Average_Unfulfilled,Average_Service_Level,Service_Level_Std,Average_Transportation_Cost,Cost_Std,Average_Delivery_Time,Average_On_Time,Average_Warehouse_Utilization
+Baseline,1302.06,1279.76,22.3,98.29,0.53,6048.06,74.58,3.98,88.41,95.33
+Combined Disruption,1558.87,966.54,592.33,62.01,0.94,3870.45,45.07,4.68,99.75,71.99
+High Demand,1563.66,1323.42,240.24,84.64,0.95,5924.18,76.62,3.71,92.25,98.57
+Limited Fleet,1300.42,965.16,335.26,74.23,1.08,3939.22,55.11,3.23,99.9,71.9
+Traffic Disruption,1299.9,1278.33,21.57,98.34,0.56,6041.16,68.36,5.97,75.83,95.26
