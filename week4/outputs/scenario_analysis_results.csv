@@ -1,0 +1,4 @@
+Scenario,Total_Demand,Total_Supply,Minimum_Cost,Average_Delivery_Time,Status
+Baseline,1300.0,1500.0,5900.0,3.5384615384615383,Optimal
+High Demand (+5%),1365.0,1500.0,,,Infeasible
+Reduced W1 Capacity (-20%),1300.0,1400.0,5900.0,3.5384615384615383,Optimal

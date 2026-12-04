@@ -1,0 +1,13 @@
+Warehouse,Distribution_Centre,Cost_Per_Unit,Delivery_Time
+W1,D1,4,3
+W1,D2,6,5
+W1,D3,9,9
+W1,D4,7,6
+W2,D1,5,4
+W2,D2,4,3
+W2,D3,7,6
+W2,D4,6,5
+W3,D1,8,7
+W3,D2,7,6
+W3,D3,5,4
+W3,D4,4,3
