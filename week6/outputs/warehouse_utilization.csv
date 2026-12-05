@@ -1,0 +1,4 @@
+Warehouse,Shipment_Quantity,Supply_Capacity,Unused_Capacity
+W1,300.0,500,200.0
+W2,400.0,400,0.0
+W3,600.0,600,0.0

@@ -1,0 +1,7 @@
+Quality_Check,Count
+Invalid trip distance,59609
+Invalid trip duration,0
+Negative fare amount,37443
+Negative total amount,35499
+Invalid pickup timestamp,0
+Invalid dropoff timestamp,0

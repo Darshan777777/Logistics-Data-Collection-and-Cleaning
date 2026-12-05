@@ -1,0 +1,39 @@
+======================================================================
+WEEK 6 - LOGISTICS IMPROVEMENT RECOMMENDATIONS
+======================================================================
+
+PROJECT FINDINGS AND RECOMMENDATIONS
+
+1. Demand Planning
+Finding: Peak taxi demand occurs at 18:00.
+Recommendation: Use hourly demand patterns to schedule vehicles and allocate operational resources before peak periods.
+
+2. Weekly Planning
+Finding: Thursday has the highest average demand.
+Recommendation: Consider higher resource availability on the busiest days while monitoring demand variations.
+
+3. Location Planning
+Finding: Pickup zone 132 has the highest trip volume.
+Recommendation: Prioritize demand monitoring and vehicle availability in high-volume pickup zones.
+
+4. Predictive Analytics
+Finding: Random Forest achieved the lowest MAE (281.81).
+Recommendation: Use the best-performing model for rolling one-hour-ahead demand forecasts and regularly monitor prediction errors.
+
+5. Transportation Optimization
+Finding: The baseline network achieved a transportation cost of 5900 and average delivery time of 3.5385.
+Recommendation: Use optimization models to allocate shipments while respecting warehouse capacity, customer demand, and delivery-time constraints.
+
+6. Scenario Risk Management
+Finding: 1 scenario(s) were infeasible in the scenario analysis.
+Recommendation: Test demand increases against route and delivery-time constraints before committing to operational plans. Evaluate alternative routes or additional capacity when a scenario is infeasible.
+
+
+SCENARIO ANALYSIS SUMMARY
+----------------------------------------------------------------------
+Baseline: Optimal
+High Demand +5 Percent: Infeasible
+W1 Capacity -20%: Optimal
+
+IMPORTANT PROJECT LIMITATION
+The NYC Yellow Taxi dataset and the hypothetical warehouse network are separate datasets. Their analytical methods are integrated as a demonstration of logistics decision-making; taxi demand is not treated as actual warehouse demand.

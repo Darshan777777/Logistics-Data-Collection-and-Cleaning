@@ -2,3 +2,13 @@ data/raw/
 data/processed/
 __pycache__/
 *.pyc
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Large Week 6 source dataset
+week6/data/processed/yellow_tripdata_2024-01_clean.csv

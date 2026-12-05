@@ -1,0 +1,4 @@
+Scenario,Status,Total_Demand,Total_Cost,Average_Delivery_Time,Total_Shipped,Unfulfilled_Demand,Explanation
+Baseline,Optimal,1300.0,5900.0,3.5385,1300.0,0.0,All constraints satisfied.
+High Demand +5 Percent,Infeasible,1365.0,,,,,Demand and delivery-time constraints cannot be satisfied together.
+W1 Capacity -20%,Optimal,1300.0,5900.0,3.5385,1300.0,0.0,All constraints satisfied.

@@ -1,0 +1,10 @@
+Quality_Metric,Record_Count
+Total records,2963707
+Valid demand records,2963707
+Invalid timestamps,0
+Invalid durations,0
+Zero or negative distance,59609
+Negative fare,37443
+Negative total amount,35499
+Valid distance records,2904098
+Valid financial records,2926144

@@ -1,0 +1,7 @@
+Area,Finding,Recommendation
+Demand Planning,Peak taxi demand occurs at 18:00.,Use hourly demand patterns to schedule vehicles and allocate operational resources before peak periods.
+Weekly Planning,Thursday has the highest average demand.,Consider higher resource availability on the busiest days while monitoring demand variations.
+Location Planning,Pickup zone 132 has the highest trip volume.,Prioritize demand monitoring and vehicle availability in high-volume pickup zones.
+Predictive Analytics,Random Forest achieved the lowest MAE (281.81).,Use the best-performing model for rolling one-hour-ahead demand forecasts and regularly monitor prediction errors.
+Transportation Optimization,The baseline network achieved a transportation cost of 5900 and average delivery time of 3.5385.,"Use optimization models to allocate shipments while respecting warehouse capacity, customer demand, and delivery-time constraints."
+Scenario Risk Management,1 scenario(s) were infeasible in the scenario analysis.,Test demand increases against route and delivery-time constraints before committing to operational plans. Evaluate alternative routes or additional capacity when a scenario is infeasible.
